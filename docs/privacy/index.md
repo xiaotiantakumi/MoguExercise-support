@@ -1,6 +1,6 @@
 # Privacy Policy for Mogu Exercise
 
-**Last Updated: February 5, 2026**
+**Last Updated: December 12, 2026**
 
 ## 1. Information We Collect
 
@@ -131,6 +131,8 @@ Alternatively, uninstalling the app will permanently remove all stored data.
 
 ### 6.2 No Collection from Children
 We do NOT knowingly collect personal information from children under 13. Since the app does not collect personal information and all data is stored locally, this is not applicable.
+
+When a parent or guardian sets up a child profile on a shared device, only the nickname, icon and chewing records the parent enters are kept, on that device only; we never receive them, and a child profile shows no purchase screens or external links unless a grown-up first passes the in-app parental check.
 
 ## 7. Third-Party Services
 
